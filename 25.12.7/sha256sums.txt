@@ -1,2 +1,2 @@
-a3cefa541f905241c1e535bbf641278be7829ffe06cdf4c5f3d6d78b2f8083f9  v1/openwrt-25.12.7-mediatek-filogic-wwgate_ax3000-squashfs-sysupgrade.bin
-eeb8edbef0479921f252cc66ee3403be4e090b895366e5bac92323f497afd357  v2/openwrt-25.12.7-mediatek-filogic-wwgate_ax3000-v2-squashfs-sysupgrade.bin
+3c1a701c4683beb93b0691be3e82b5f8302f1b9dde7d11c7356d77188a0a0a75  v1/openwrt-25.12.7-mediatek-filogic-wwgate_ax3000-squashfs-sysupgrade.bin
+e361c293799df5cbb6bba59818c26acd21cca0d6bb478dd3cbdd0789e671fc03  v2/openwrt-25.12.7-mediatek-filogic-wwgate_ax3000-v2-squashfs-sysupgrade.bin
